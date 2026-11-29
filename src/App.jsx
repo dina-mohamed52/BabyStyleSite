@@ -8,6 +8,7 @@ import "react-toastify/dist/ReactToastify.css";
 import WhatsAppButton from "./ui/WhatsAppButton";
 import LoadingSpinner from "./ui/LoadingSpinner";
 import LegginLinedGirlsHomePage from "./features/legginsLinedGirls/LegginLinedGirlsHomePage";
+import LegginsLined from "./pages/LegginsLined";
 
 // Create QueryClient outside the component
 const queryClient = new QueryClient();
@@ -59,8 +60,9 @@ function App() {
             <Route path="clothes" element={<ClothesHomePage />} />
             <Route path="clothes/:category" element={<Clothes />} />
             <Route path="Turbon" element={<TurbonHomePage />} />
-            <Route path="turbon/:category" element={<Turbon />} />\
+            <Route path="turbon/:category" element={<Turbon />} />
             <Route path="LegginsLinedGHome" element={<LegginLinedGirlsHomePage />} />
+            <Route path="LegginsLinedGHome/:category" element={<LegginsLined />} />
             
           </Route>
         </Routes>
