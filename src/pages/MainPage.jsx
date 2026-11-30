@@ -12,6 +12,7 @@ import {
   ShoppingBag,
 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import BestSellers from "../ui/BestSellerCard";
 
 /* ---------- scroll reveal (no external animation library) ---------- */
 function useReveal() {
@@ -664,6 +665,8 @@ export default function MainPage() {
           </div>
         </div>
       </section>
+       {/* ✅ الكومبوننت المنفصل */}
+                <BestSellers />
 
       {/* CTA */}
       <section className="relative py-20 px-4 overflow-hidden">

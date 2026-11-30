@@ -285,6 +285,132 @@ export const winterLined = [
    
   },
 
+/************************** ********************ليجن فرو مبطن بناتي + شربات دفاية*****************************/ 
+
+{
+  id: 'girlsFurLined',
+  name: "ليجن مبطن فرو بناتي",
+  category: "leggins-girls-fur", // غيّريها حسب الـ category اللي عندك
+  productColors: [
+    {
+      color: "أسود",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/black_fleece_tights_no_logo.webp",
+      sizes: [
+        { size: "S", age: "من 3 ل 6 سنين", category: "girl" },
+        { size: "M", age: "من 6 ل 8 سنين", category: "girl" },
+        { size: "L", age: "من 9 ل 12 سنة", category: "girl" },
+      ],
+    },
+    {
+      color: "بيج",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/beige_tights_no_logo.webp", 
+      sizes: [
+        { size: "S", age: "من 3 ل 6 سنين", category: "girl" },
+        { size: "M", age: "من 6 ل 8 سنين", category: "girl" },
+        { size: "L", age: "من 9 ل 12 سنة", category: "girl" },
+      ],
+    },
+    {
+      color: "أوف وايت",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/off_white_tights_no_mila_logo.webp", 
+      sizes: [
+        { size: "S", age: "من 3 ل 6 سنين", category: "girl" },
+        { size: "M", age: "من 6 ل 8 سنين", category: "girl" },
+        { size: "L", age: "من 9 ل 12 سنة", category: "girl" },
+      ],
+    },
+  ],
+  avalibeColors: ["أسود", "بيج", "أوف وايت"],
+  image: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/black_beige_fleece_tights.webp", 
+  sizes: [
+    { size: "S", age: "من 3 ل 6 سنين", category: "girl" },
+    { size: "M", age: "من 6 ل 8 سنين", category: "girl" },
+    { size: "L", age: "من 9 ل 12 سنة", category: "girl" },
+  ],
+},
+ {
+  id: 'warmSocks',
+  name: "شربات دفاية",
+  category: "leggins-girls-fur",
+  productColors: [
+    {
+      color: "بيج",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D9%87%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/beige_socks_white_background.webp",
+      sizes: [
+        { size: "4-2",   age: "من سنة ونص ل 3 سنين", category: "girl" },
+        { size: "6-4",   age: "من 3 ل 5 سنين",       category: "girl" },
+        { size: "8-6",   age: "من 5 ل 7 سنين",       category: "girl" },
+        { size: "10-8",  age: "من 7 ل 9 سنين",       category: "girl" },
+        { size: "12-10", age: "من 9 ل 11 سنة",       category: "girl" },
+      ],
+    },
+    {
+      color: "أسود",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D9%87%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/black_socks_white_contrast_background.webp",
+      sizes: [
+        { size: "4-2",   age: "من سنة ونص ل 3 سنين", category: "girl" },
+        { size: "6-4",   age: "من 3 ل 5 سنين",       category: "girl" },
+        { size: "8-6",   age: "من 5 ل 7 سنين",       category: "girl" },
+        { size: "10-8",  age: "من 7 ل 9 سنين",       category: "girl" },
+        { size: "12-10", age: "من 9 ل 11 سنة",       category: "girl" },
+      ],
+    },
+    {
+      color: "نبيتي",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D9%87%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/burgundy_socks_white_background.webp",
+      sizes: [
+        { size: "4-2",   age: "من سنة ونص ل 3 سنين", category: "girl" },
+        { size: "6-4",   age: "من 3 ل 5 سنين",       category: "girl" },
+        { size: "8-6",   age: "من 5 ل 7 سنين",       category: "girl" },
+        { size: "10-8",  age: "من 7 ل 9 سنين",       category: "girl" },
+        { size: "12-10", age: "من 9 ل 11 سنة",       category: "girl" },
+      ],
+    },
+    {
+      color: "رمادي",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D9%87%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/gray_socks_white_background.webp",
+      sizes: [
+        { size: "4-2",   age: "من سنة ونص ل 3 سنين", category: "girl" },
+        { size: "6-4",   age: "من 3 ل 5 سنين",       category: "girl" },
+        { size: "8-6",   age: "من 5 ل 7 سنين",       category: "girl" },
+        { size: "10-8",  age: "من 7 ل 9 سنين",       category: "girl" },
+        { size: "12-10", age: "من 9 ل 11 سنة",       category: "girl" },
+      ],
+    },
+    {
+      color: "كحلي",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D9%87%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/navy_socks_white_background.webp",
+      sizes: [
+        { size: "4-2",   age: "من سنة ونص ل 3 سنين", category: "girl" },
+        { size: "6-4",   age: "من 3 ل 5 سنين",       category: "girl" },
+        { size: "8-6",   age: "من 5 ل 7 سنين",       category: "girl" },
+        { size: "10-8",  age: "من 7 ل 9 سنين",       category: "girl" },
+        { size: "12-10", age: "من 9 ل 11 سنة",       category: "girl" },
+      ],
+    },
+    {
+      color: "بينك",
+      img: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D9%87%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/pink_socks_white_background.webp",
+      sizes: [
+        { size: "4-2",   age: "من سنة ونص ل 3 سنين", category: "girl" },
+        { size: "6-4",   age: "من 3 ل 5 سنين",       category: "girl" },
+        { size: "8-6",   age: "من 5 ل 7 سنين",       category: "girl" },
+        { size: "10-8",  age: "من 7 ل 9 سنين",       category: "girl" },
+        { size: "12-10", age: "من 9 ل 11 سنة",       category: "girl" },
+      ],
+    },
+  ],
+  avalibeColors: ["بيج", "أسود", "نبيتي", "رمادي", "كحلي", "بينك"],
+  image: "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D9%87%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/girls_warm_socks_sizes_english.webp",
+  sizes: [
+    { size: "4-2",   age: "من سنة ونص ل 3 سنين", category: "girl" },
+    { size: "6-4",   age: "من 3 ل 5 سنين",       category: "girl" },
+    { size: "8-6",   age: "من 5 ل 7 سنين",       category: "girl" },
+    { size: "10-8",  age: "من 7 ل 9 سنين",       category: "girl" },
+    { size: "12-10", age: "من 9 ل 11 سنة",       category: "girl" },
+  ],
+}
+
 
 
 ];

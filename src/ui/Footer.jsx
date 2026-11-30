@@ -1,22 +1,29 @@
-import { FaWhatsapp, FaFacebookF } from "react-icons/fa";
+import { FaWhatsapp, FaFacebookF, FaFacebookMessenger } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 
+const MESSENGER_PAGE_ID = "856928450832907";
+
 export default function Footer() {
-  const { t, i18n } = useTranslation();
-  const isRTL = i18n.language === "ar";
+  const { t } = useTranslation();
+
+  const handleMessengerClick = () => {
+    window.open(
+      `https://m.me/${MESSENGER_PAGE_ID}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
+  };
 
   return (
-    <footer className="relative z-[50] bg-gradient-to-b from-gray-900 to-gray-950 text-gray-300
-     py-8 overflow-hidden">
-      {/* Simple Decorative Element */}
+    <footer className="relative z-[50] bg-gradient-to-b from-gray-900 to-gray-950 text-gray-300 py-8 overflow-hidden">
+      {/* Decorative */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-0 left-0 w-32 h-32 bg-pink-500 rounded-full filter blur-3xl"></div>
-        <div className="absolute bottom-0 right-0 w-32 h-32 bg-gray-500 rounded-full filter blur-3xl"></div>
+        <div className="absolute top-0 left-0 w-32 h-32 bg-pink-500 rounded-full filter blur-3xl" />
+        <div className="absolute bottom-0 right-0 w-32 h-32 bg-gray-500 rounded-full filter blur-3xl" />
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
-        {/* Main Content */}
         <div className="flex flex-col items-center space-y-4">
           {/* Brand */}
           <Link
@@ -39,16 +46,17 @@ export default function Footer() {
               <FaFacebookF className="w-4 h-4" />
             </a>
 
-            {/* WhatsApp */}
-            <a
-              href="https://wa.me/201001841284?text=مرحبا%%20عايز%20استفسر%20عن%20الموقع%20👋"
-              target="_blank"
-              rel="noopener noreferrer"
+            {/* Messenger */}
+            <button
+              type="button"
+              onClick={handleMessengerClick}
               className="w-10 h-10 bg-gray-800/80 rounded-full flex items-center justify-center text-gray-400 hover:bg-gradient-to-r hover:from-pink-500 hover:to-pink-600 hover:text-white transition-all duration-300 transform hover:scale-110"
-              aria-label="WhatsApp"
+              aria-label="Messenger"
             >
-              <FaWhatsapp className="w-4 h-4" />
-            </a>
+              <FaFacebookMessenger className="w-4 h-4" />
+            </button>
+
+          
           </div>
 
           {/* Copyright */}
