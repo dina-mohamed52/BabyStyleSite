@@ -1438,7 +1438,7 @@ const LifestyleSection = memo(function LifestyleSection({ img }) {
   );
 });
 
-const FaqSection = memo(function FaqSection() {
+ export const FaqSection = memo(function FaqSection() {
   const [openFaq, setOpenFaq] = useState(0);
 
   return (

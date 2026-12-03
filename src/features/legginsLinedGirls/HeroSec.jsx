@@ -124,20 +124,20 @@ export default function HeroSec({ hero = defaultHero }) {
           className="absolute inset-0"
           style={{
             background: `linear-gradient(to top,
-              rgba(250,247,242,0.95) 0%,
-              rgba(250,247,242,0.7) 30%,
-              rgba(250,247,242,0.25) 60%,
-              rgba(250,247,242,0.05) 100%)`,
+      rgba(250,247,242,0.77) 0%,
+      rgba(250,247,242,0.44) 25%,
+      rgba(250,247,242,0.11) 55%,
+      rgba(250,247,242,0.01) 100%)`,
           }}
         />
         <div
           className="absolute inset-0 hidden md:block"
           style={{
             background: `linear-gradient(to left,
-              rgba(250,247,242,0.92) 0%,
-              rgba(250,247,242,0.55) 35%,
-              rgba(250,247,242,0.15) 70%,
-              transparent 100%)`,
+      rgba(250,247,242,0.77) 0%,
+      rgba(250,247,242,0.35) 30%,
+      rgba(250,247,242,0.11) 65%,
+      transparent 100%)`,
           }}
         />
 
@@ -166,7 +166,8 @@ export default function HeroSec({ hero = defaultHero }) {
             {/* Title */}
             <motion.h1
               variants={item}
-              className="mb-5 text-[clamp(2.4rem,10vw,4rem)] font-extrabold leading-[1.1] tracking-tight md:text-[clamp(3.4rem,5.5vw,5.2rem)]"
+              className="mb-5 text-[clamp(2.4rem,10vw,4rem)] font-extrabold
+               leading-[1.1] tracking-tight md:text-[clamp(3.4rem,5.5vw,5.2rem)]"
               style={{ color: C.ink }}
             >
               {hero.titleLine1}
