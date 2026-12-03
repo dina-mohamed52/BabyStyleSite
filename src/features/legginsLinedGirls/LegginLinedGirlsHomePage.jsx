@@ -1,5 +1,7 @@
+// src/features/legginsLinedGirls/LegginLinedGirlsHomePage.jsx
 import React from "react";
 import { motion, MotionConfig, useScroll, useTransform } from "framer-motion";
+import { Link } from "react-router-dom";
 import {
   ArrowLeft,
   ArrowUpLeft,
@@ -19,9 +21,14 @@ const IMG_WOMEN =
 const IMG_GIRLS =
   "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/fleece_tights_four_colors.webp";
 
+// ─── MotionLink ───
+const MotionLink = motion.create(Link);   // framer-motion v11+
+// لو إصدار أقدم: const MotionLink = motion(Link);
+
+// ─── Pages data ───
 const pages = [
   {
-    href: "/LegginsLinedGHome/women",
+    to: "/LegginsLinedGHome/leggins-women-fur",   // ✅ to مش href
     tag: "حريمي",
     title: "ليجن مبطن حريمي + شربات دفاية",
     desc: "خصر عالي ودفا طول اليوم.",
@@ -29,7 +36,7 @@ const pages = [
     img: IMG_WOMEN,
   },
   {
-    href: "/LegginsLinedGHome/girls",
+    to: "/LegginsLinedGHome/leggins-girls-fur",   // ✅ to مش href
     tag: "بناتي",
     title: "ليجن مبطن بناتي + شربات دفاية",
     desc: "بطانة فرو ناعمة للعب والجري.",
@@ -60,7 +67,7 @@ function Hero() {
         {/* Gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/20 md:bg-gradient-to-l md:from-black md:via-black/60 md:to-black/10" />
 
-        {/* Content — mobile: bottom stack / desktop: bottom-start with wider width */}
+        {/* Content */}
         <div className="absolute inset-0 flex flex-col justify-end px-6 pb-10 md:px-16 md:pb-16 lg:px-20 lg:pb-20 text-white">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -103,7 +110,7 @@ function Hero() {
               </a>
             </div>
 
-            {/* Trust row — shows on desktop only */}
+            {/* Trust row */}
             <div className="hidden md:flex items-center gap-6 mt-10 text-[12px] text-white/50">
               {[
                 { Icon: Truck, text: "شحن 5 أيام" },
@@ -124,7 +131,7 @@ function Hero() {
           </motion.div>
         </div>
 
-        {/* Floating rating card — top left mobile / top right desktop */}
+        {/* Floating rating card */}
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -144,7 +151,7 @@ function Hero() {
           </span>
         </motion.div>
 
-        {/* Floating cozy badge — desktop only */}
+        {/* Floating cozy badge */}
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -194,8 +201,8 @@ function Hero() {
 // ─── Page card ───
 function PageCard({ page, index }) {
   return (
-    <motion.a
-      href={page.href}
+    <MotionLink
+      to={page.to}                                  /* ✅ to مش href */
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
@@ -224,7 +231,7 @@ function PageCard({ page, index }) {
           <ArrowUpLeft size={18} strokeWidth={2.2} />
         </span>
       </div>
-    </motion.a>
+    </MotionLink>
   );
 }
 
@@ -257,7 +264,7 @@ export default function LegginLinedGirlsHomePage() {
             </div>
             <div className="grid gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-3">
               {pages.map((p, i) => (
-                <PageCard key={p.href} page={p} index={i} />
+                <PageCard key={p.to} page={p} index={i} />   /* ✅ key={p.to} */
               ))}
             </div>
           </section>
