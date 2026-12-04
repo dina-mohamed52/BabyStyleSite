@@ -481,12 +481,12 @@ function CheckoutPage() {
                               </span>
                             </div>
                           )}
-                          <div className="flex items-center gap-1.5 text-xs bg-gradient-to-r from-[#F5A0CA]/20 to-[#F472B6]/10 px-3 py-1.5 rounded-xl">
+                          {/* <div className="flex items-center gap-1.5 text-xs bg-gradient-to-r from-[#F5A0CA]/20 to-[#F472B6]/10 px-3 py-1.5 rounded-xl">
                             <Package className="w-3.5 h-3.5 text-[#F472B6]" />
                             <span className="text-[#1C2533] font-medium">
                               الكمية: {item.quantity}
                             </span>
-                          </div>
+                          </div> */}
                         </div>
 
                         {/* Offer pieces - Modern Design */}

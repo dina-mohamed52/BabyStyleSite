@@ -25,16 +25,19 @@ const themeStyles = {
   },
 };
 
-export default function OfferCard({ offer, theme }) {
+export default function OfferCard({ offer, theme, onSelect }) {   // ✅ زوّد onSelect
   const t = themeStyles[theme] ?? themeStyles.kids;
 
   return (
-    <div
+    <button                                                       // ✅ div → button
+      type="button"
+      onClick={() => onSelect?.(offer)}                           // ✅ onClick
       className={`group relative overflow-hidden rounded-2xl border ${t.card} ${t.bg}
         p-4 pt-6 transition-all duration-300 ease-out
         hover:-translate-y-1.5 ${t.glow}
         ring-1 ring-transparent ${t.ring}
-        flex flex-col items-center gap-3`}
+        flex flex-col items-center gap-3
+        text-right w-full cursor-pointer`}                        // ✅ cursor + w-full
     >
       {/* Badge */}
       {offer.tag && (
@@ -67,6 +70,11 @@ export default function OfferCard({ offer, theme }) {
         </span>
         <span className={`text-sm font-bold ${t.currency} mb-0.5`}>ج</span>
       </div>
-    </div>
+
+      {/* ✅ CTA hint */}
+      <span className="text-[11px] font-bold text-[#2B1A3F]/50 group-hover:text-[#2B1A3F] transition-colors">
+        اختاري العرض ←
+      </span>
+    </button>
   );
 }

@@ -141,6 +141,17 @@ const SEASONS = {
     softLight: "#EFF6FF",
     tagline: "دفء وأناقة بأجواء دافئة وإطلالة ناعمة",
     categories: [
+       {
+        id: 7,
+        name: " ليجنز مبطنة فرو وشربات دفاية حريمي وبناتي ",
+        nameEn: "Winter Lined",
+        path: "/LegginsLinedGHome",
+        image:
+  "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A%2B%20%D8%B4%D8%B1%D8%A8%D8%A7%D8%AA%20%D8%AF%D9%81%D8%A7%D9%8A%D8%A9/%D9%84%D9%8A%D8%AC%D9%86%20%D9%81%D8%B1%D9%88%20%D8%A8%D9%86%D8%A7%D8%AA%D9%8A/fleece_tights_four_colors.webp",
+
+        items: "14+ منتج",
+        badge: "جديد ",
+      },
       {
         id: 4,
         name: "كولونات رسومات شتوية",
@@ -182,6 +193,7 @@ const SEASONS = {
           "https://images.baby-style-store.com/%D9%84%D9%8A%D8%AC%D9%86%20%D8%B1%D9%8A%D8%A8/photo_1_2026-09-03_01-04-55.jpg",
         path: "/clothes/legging",
       },
+      
     ],
   },
 };
